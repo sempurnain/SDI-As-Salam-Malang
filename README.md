@@ -26,7 +26,7 @@ Menjalankan Proyek secara Lokal
 Prasyarat
 Pastikan Node.js dan npm telah terpasang.
 Instalasi
-1. Clone repository:git clone https://github.com/USERNAME/SDI-As-Salam-Malang.git
+1. Clone repository:git clone https://github.com/sempurnain/SDI-As-Salam-Malang.git
 2. Masuk ke direktori proyek:cd SDI-As-Salam-Malang
 3. Instal dependensi:npm install
 4. Jalankan development server:npm run dev
